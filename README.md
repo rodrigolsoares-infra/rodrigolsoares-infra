@@ -1,18 +1,19 @@
 # Olá, eu sou o Rodrigo 👋
-**Analista de Suporte Técnico N2 | Redes, NOC & Monitoramento**
+**Analista de Suporte Técnico (N1/N2) | Infraestrutura de TI, Redes & Monitoramento**
 
 📍 Timbó, Santa Catarina | Disponível para atuação Presencial, Híbrida ou Remota
 
 ### 👤 Sobre Mim
 
-Profissional focado em **Suporte N1/N2, Infraestrutura de Redes e Operações de NOC / Monitoramento**, com sólida bagagem corporativa em auditoria de processos, conformidade e resolução de problemas.
+Profissional graduado em **Análise e Desenvolvimento de Sistemas (ADS)**, certificado em **Google IT Support**, **Cisco CCST Networking** e **ITIL v4**, com foco em **Suporte Técnico (N1/N2)**, **Infraestrutura de TI** e **Sustentação de Sistemas**.
 
-Atualmente, dedico minha evolução técnica ao desenvolvimento de **laboratórios práticos de alta complexidade**, simulando ambientes corporativos reais:
-- **Redes & Conectividade:** Arquitetura hierárquica Cisco (L2/L3), roteamento inter-VLAN, Trunking (802.1Q), redundância L2 (STP) e links WAN multi-site.
-- **Observabilidade & NOC:** Implementação e gestão de monitoramento em tempo real com **Zabbix Server 7.0** e **Grafana Enterprise** (métricas de ativos de rede e servidores, triggers e alertas visuais).
-- **Gestão de Identidades & Sistemas:** Active Directory DS, infraestrutura híbrida (Microsoft Entra ID) e automação via PowerShell.
+Combino **mais de 6 anos de experiência corporativa** na operação de sistemas ERP (**SAP, TOTVS e Consinco**), auditoria de processos e atendimento a usuários em ambientes de grande porte com laboratórios práticos que simulam infraestruturas corporativas reais:
 
-Busco oportunidades como **Assistente / Analista de Monitoramento (NOC)** e **Analista de Suporte / Redes**, aplicando diagnósticos ágeis (troubleshooting L1/L2) para garantir alta disponibilidade e cumprimento de SLAs.
+* **Sistemas, Virtualização & Identidade:** Administração de Windows Server 2022 (Active Directory DS, GPO, DNS, DHCP, File Server), Windows 10/11, Linux (Debian), virtualização com Hyper-V, infraestrutura híbrida (Microsoft Entra ID) e automação via PowerShell.
+* **Redes & Conectividade:** Arquitetura hierárquica Cisco (L2/L3), segmentação com VLANs, roteamento inter-VLAN, Trunking (802.1Q), redundância (STP), VPN e links WAN multi-site.
+* **Monitoramento & Gestão de Chamados (ITSM):** Implementação e administração de monitoramento em tempo real com **Zabbix 7.0** e **Grafana**, além de gestão de chamados, inventário de ativos e SLAs com **GLPI** sob boas práticas **ITIL v4**.
+
+Busco oportunidades como **Analista de Suporte Técnico (N1/N2)**, **Assistente de Infraestrutura de TI** ou **Sustentação ERP**, aplicando diagnóstico estruturado de causa raiz e documentação técnica para garantir alta disponibilidade e continuidade operacional.
 
 
 Seja bem-vindo(a) ao meu portfólio prático de Tecnologia da Informação.
