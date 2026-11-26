@@ -5,7 +5,7 @@
 
 ### 👤 Sobre Mim
 
-Profissional graduado em **Análise e Desenvolvimento de Sistemas (ADS)**, certificado em **Google IT Support**, **Cisco CCST Networking** e **ITIL v4**, com foco em **Suporte Técnico (N1/N2)**, **Infraestrutura de TI** e **Sustentação de Sistemas**.
+Profissional graduado em **Análise e Desenvolvimento de Sistemas (ADS)**, certificado em **Google IT Support**, **Cisco CCST Networking & Cybersecurity** e **noções em ITIL v4**, com foco em **Suporte Técnico (N1/N2)**, **Infraestrutura de TI** e **Sustentação de Sistemas**.
 
 Combino **mais de 6 anos de experiência corporativa** na operação de sistemas ERP (**SAP, TOTVS e Consinco**), auditoria de processos e atendimento a usuários em ambientes de grande porte com laboratórios práticos que simulam infraestruturas corporativas reais:
 
