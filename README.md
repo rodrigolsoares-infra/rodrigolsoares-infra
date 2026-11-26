@@ -9,7 +9,7 @@ Profissional graduado em **Análise e Desenvolvimento de Sistemas (ADS)**, certi
 
 Combino **mais de 6 anos de experiência corporativa** na operação de sistemas ERP (**SAP, TOTVS e Consinco**), auditoria de processos e atendimento a usuários em ambientes de grande porte com laboratórios práticos que simulam infraestruturas corporativas reais:
 
-* **Sistemas, Virtualização & Identidade:** Administração de Windows Server 2022 (Active Directory DS, GPO, DNS, DHCP, File Server), Windows 10/11, Linux (Debian), virtualização com Hyper-V, infraestrutura híbrida (Microsoft Entra ID) e automação via PowerShell.
+* **Sistemas, Virtualização & Identidade:** Administração de Windows Server 2022 (Active Directory DS, GPO, DNS, DHCP, File Server), Windows 10/11, Linux, virtualização com Hyper-V, infraestrutura híbrida (Microsoft Entra ID) e automação via PowerShell.
 * **Redes & Conectividade:** Arquitetura hierárquica Cisco (L2/L3), segmentação com VLANs, roteamento inter-VLAN, Trunking (802.1Q), redundância (STP), VPN e links WAN multi-site.
 * **Monitoramento & Gestão de Chamados (ITSM):** Implementação e administração de monitoramento em tempo real com **Zabbix 7.0** e **Grafana**, além de gestão de chamados, inventário de ativos e SLAs com **GLPI** sob boas práticas **ITIL v4**.
 
